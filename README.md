@@ -29,8 +29,8 @@ Right now I'm working on a post-quantum secure file database in Rust and an ETL 
 | --- | --- | --- | --- |
 | Post-quantum database engine | New file database engine secured with post-quantum cryptography | Rust | Private (work) |
 | ETL platform | Platform for extracting, transforming and loading data between systems | TypeScript, Node.js | Private (work) |
-| Portfolio | Personal portfolio site with about, skills, certifications and projects | HTML, CSS, JavaScript | [Live](https://amanyadav12256.github.io/aman-portfolio.github.io/) · [Code](https://github.com/Amanyadav12256/aman-portfolio.github.io) |
+| Portfolio | Personal portfolio site with about, skills, certifications and projects | HTML, CSS, JavaScript | [Live](https://amanyadav12256.github.io/) · [Code](https://github.com/Amanyadav12256/Amanyadav12256.github.io) |
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/aman-yadav12/) · [Portfolio](https://amanyadav12256.github.io/aman-portfolio.github.io/) · [Email](mailto:yadavravinsh01@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/aman-yadav12/) · [Portfolio](https://amanyadav12256.github.io/) · [Email](mailto:yadavravinsh01@gmail.com)
