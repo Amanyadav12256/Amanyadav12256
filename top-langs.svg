@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="215" viewBox="0 0 330 215" role="img" aria-label="Most used languages">
+<rect x="0.5" y="0.5" width="329" height="214" rx="6" fill="#1a1b27" stroke="#2a2e45"/>
+<text x="25" y="36" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="18" font-weight="600" fill="#70a5fd">Most Used Languages</text>
+<text x="25" y="54" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" fill="#7982a9">By lines added in my own commits</text>
+<clipPath id="bar"><rect x="25" y="68" width="280" height="9" rx="4.5"/></clipPath>
+<g clip-path="url(#bar)">
+<rect x="25.0" y="68" width="258.8" height="9" fill="#3178c6"/>
+<rect x="283.8" y="68" width="13.0" height="9" fill="#dea584"/>
+<rect x="296.8" y="68" width="6.3" height="9" fill="#f1e05a"/>
+<rect x="303.0" y="68" width="2.5" height="9" fill="#cb171e"/>
+<rect x="305.5" y="68" width="2.5" height="9" fill="#563d7c"/>
+<rect x="308.0" y="68" width="2.5" height="9" fill="#e34c26"/>
+</g>
+<circle cx="30" cy="100" r="5" fill="#3178c6"/>
+<text x="42" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" fill="#c0caf5">TypeScript <tspan fill="#7982a9">92.4%</tspan></text>
+<circle cx="180" cy="100" r="5" fill="#dea584"/>
+<text x="192" y="104" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" fill="#c0caf5">Rust <tspan fill="#7982a9">4.6%</tspan></text>
+<circle cx="30" cy="130" r="5" fill="#f1e05a"/>
+<text x="42" y="134" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" fill="#c0caf5">JavaScript <tspan fill="#7982a9">2.2%</tspan></text>
+<circle cx="180" cy="130" r="5" fill="#cb171e"/>
+<text x="192" y="134" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" fill="#c0caf5">YAML <tspan fill="#7982a9">0.5%</tspan></text>
+<circle cx="30" cy="160" r="5" fill="#563d7c"/>
+<text x="42" y="164" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" fill="#c0caf5">CSS <tspan fill="#7982a9">0.2%</tspan></text>
+<circle cx="180" cy="160" r="5" fill="#e34c26"/>
+<text x="192" y="164" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="12.5" fill="#c0caf5">HTML <tspan fill="#7982a9">&lt;0.1%</tspan></text>
+</svg>
